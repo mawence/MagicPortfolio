@@ -5,19 +5,19 @@ import { baseURL } from "@/app/resources";
 const downloads = [
   {
     label: "Windows",
-    description: "Installateur pour Windows 10 / 11",
+    description: "GTA VII 0.1.0 installer",
     icon: "windows",
     href: "https://www.mediafire.com/file/4bkjnisjoducejr/GTA_VII.zip/file",
   },
   {
     label: "macOS",
-    description: "Application pour macOS",
+    description: "GTA VII 0.1.0 installer",
     icon: "apple",
     href: "https://www.mediafire.com/file/4bkjnisjoducejr/GTA_VII.zip/file",
   },
   {
     label: "Version Portable",
-    description: "Version sans installation",
+    description: "GTA VII 0.1.0",
     icon: "download",
     href: "https://www.mediafire.com/file/4bkjnisjoducejr/GTA_VII.zip/file",
   },
@@ -80,7 +80,7 @@ export default function Gta7() {
       >
         <Column gap="4" horizontal="center">
           <Heading as="h2" variant="heading-strong-l" align="center">
-            Téléchargements
+            téléchargements
           </Heading>
           <Text variant="body-default-m" onBackground="neutral-weak" align="center">
             Choisis la version adaptée à ton système.
