@@ -23,6 +23,7 @@ import {
   HiArrowRight,
   HiOutlineEye,
   HiOutlineEyeSlash,
+  HiArrowDownTray,
 } from "react-icons/hi2";
 
 import {
@@ -39,7 +40,7 @@ import {
 
 import { BiPen } from "react-icons/bi";
 
-import { FaDiscord, FaGithub, FaLinkedin, FaXTwitter } from "react-icons/fa6";
+import { FaDiscord, FaGithub, FaLinkedin, FaXTwitter, FaWindows, FaApple } from "react-icons/fa6";
 
 import { MdOutlineDraw } from "react-icons/md";
 
@@ -78,4 +79,7 @@ export const iconLibrary: Record<string, IconType> = {
   x: FaXTwitter,
   clipboard: HiClipboard,
   arrowUpRightFromSquare: HiArrowTopRightOnSquare,
+  windows: FaWindows,
+  apple: FaApple,
+  download: HiArrowDownTray,
 };

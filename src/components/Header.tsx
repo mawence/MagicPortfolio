@@ -45,6 +45,9 @@ export default TimeDisplay;
 export const Header = () => {
   const pathname = usePathname() ?? "";
 
+  // Pas de navbar sur la page de téléchargement
+  if (pathname.startsWith("/gta7")) return null;
+
   return (
     <>
       <Fade hide="s" fillWidth position="fixed" height="80" zIndex={9} />

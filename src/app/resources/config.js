@@ -8,6 +8,7 @@ const routes = {
   "/gallery": true,
   "/modelisations": true,
   "/graphismes": true,
+  "/gta7": true,
 };
 
 // Enable password protection on selected routes
